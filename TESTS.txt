@@ -1,0 +1,20 @@
+test_cache (test_server.LedgerTest.test_cache) ... WARNING:root:AAPL refresh failed TimeoutError
+ok
+test_conflict (test_server.LedgerTest.test_conflict) ... ok
+test_currency (test_server.LedgerTest.test_currency) ... ok
+test_lookup (test_server.LedgerTest.test_lookup) ... ok
+test_quarter (test_server.LedgerTest.test_quarter) ... ok
+test_recompute (test_server.LedgerTest.test_recompute) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+Offline fixture — configure SEC_USER_AGENT · Retrieved 2026-12-29 01:51 UTC (earliest facts)
+PASS browser workflow
+SEC · 1h cache · Retrieved 2026-12-29 01:54 UTC (earliest facts)
+PASS browser workflow
+INFO:root:{'url': 'https://data.sec.gov/submissions/CIK0000320193.json', 'status': 200, 'retrieved': '2026-12-29T01:54:53+00:00'}
+INFO:root:{'url': 'https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json', 'status': 200, 'retrieved': '2026-12-29T01:54:54+00:00'}
+INFO:root:{'url': 'https://data.sec.gov/submissions/CIK0000789019.json', 'status': 200, 'retrieved': '2026-12-29T01:54:55+00:00'}
+INFO:root:{'url': 'https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json', 'status': 200, 'retrieved': '2026-12-29T01:54:55+00:00'}

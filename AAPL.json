@@ -1,0 +1,88 @@
+{
+  "ticker": "AAPL",
+  "cik": 320193,
+  "name": "Apple Inc.",
+  "years": [
+    {
+      "start": "2024-09-29",
+      "end": "2025-09-27",
+      "accession": "0000320193-25-000079",
+      "filed": "2025-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "values": [
+        416161000000,
+        133050000000,
+        112010000000,
+        111482000000,
+        12715000000,
+        98767000000,
+        31.97079976259188
+      ],
+      "tags": [
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "OperatingIncomeLoss",
+        "NetIncomeLoss",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "PaymentsToAcquirePropertyPlantAndEquipment"
+      ]
+    },
+    {
+      "start": "2023-10-01",
+      "end": "2024-09-28",
+      "accession": "0000320193-24-000123",
+      "filed": "2024-11-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+      "values": [
+        391035000000,
+        123216000000,
+        93736000000,
+        118254000000,
+        9447000000,
+        108807000000,
+        31.51022287007557
+      ],
+      "tags": [
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "OperatingIncomeLoss",
+        "NetIncomeLoss",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "PaymentsToAcquirePropertyPlantAndEquipment"
+      ]
+    },
+    {
+      "start": "2022-09-25",
+      "end": "2023-09-30",
+      "accession": "0000320193-23-000106",
+      "filed": "2023-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+      "values": [
+        383285000000,
+        114301000000,
+        96995000000,
+        110543000000,
+        10959000000,
+        99584000000,
+        29.82141226502472
+      ],
+      "tags": [
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "OperatingIncomeLoss",
+        "NetIncomeLoss",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "PaymentsToAcquirePropertyPlantAndEquipment"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "status": 200,
+      "retrieved": "2026-12-29T01:51:15+00:00"
+    },
+    {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "status": 200,
+      "retrieved": "2026-12-29T01:51:16+00:00"
+    }
+  ]
+}

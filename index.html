@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LedgerLens · Filing review</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+            <path
+              fill="#64e4c3"
+              d="M1 8L15 1l14 7-14 7zM1 14l4-2 10 5 10-5 4 2-14 7zM1 20l4-2 10 5 10-5 4 2-14 7z"
+            /></svg
+          >LedgerLens</strong
+        ><span>Research workspace</span
+        ><small>SEC EDGAR &nbsp; / &nbsp; 10-K</small>
+      </nav>
+    </header>
+    <main>
+      <div class="row">
+        <div>
+          <small>ANNUAL FILINGS &nbsp; / &nbsp; PEER REVIEW</small>
+          <h1>Financial comparison</h1>
+        </div>
+        <div class="actions">
+          <button id="refresh">↻ &nbsp; Refresh SEC</button
+          ><button id="exportBtn">↓ &nbsp; Export CSV</button
+          ><button class="primary" id="review">Review brief &nbsp; →</button>
+        </div>
+      </div>
+      <div id="status" role="status">Reading filing data…</div>
+      <div id="workspace"></div>
+      <footer>
+        Original 10-Ks only · Different fiscal calendars · USD rounded for
+        display · Research use only
+      </footer>
+    </main>
+    <dialog>
+      <div class="row">
+        <h2 id="title"></h2>
+        <button id="closeBtn" aria-label="Close">×</button>
+      </div>
+      <div id="detail"></div>
+    </dialog>
+  </body>
+</html>

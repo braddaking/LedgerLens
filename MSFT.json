@@ -1,0 +1,88 @@
+{
+  "ticker": "MSFT",
+  "cik": 789019,
+  "name": "MICROSOFT CORP",
+  "years": [
+    {
+      "start": "2024-07-01",
+      "end": "2025-06-30",
+      "accession": "0000950170-25-100235",
+      "filed": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "values": [
+        281724000000,
+        128528000000,
+        101832000000,
+        136162000000,
+        64551000000,
+        71611000000,
+        45.62195624085985
+      ],
+      "tags": [
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "OperatingIncomeLoss",
+        "NetIncomeLoss",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "PaymentsToAcquirePropertyPlantAndEquipment"
+      ]
+    },
+    {
+      "start": "2023-07-01",
+      "end": "2024-06-30",
+      "accession": "0000950170-24-087843",
+      "filed": "2024-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "values": [
+        245122000000,
+        109433000000,
+        88136000000,
+        118548000000,
+        44477000000,
+        74071000000,
+        44.64429957327372
+      ],
+      "tags": [
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "OperatingIncomeLoss",
+        "NetIncomeLoss",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "PaymentsToAcquirePropertyPlantAndEquipment"
+      ]
+    },
+    {
+      "start": "2022-07-01",
+      "end": "2023-06-30",
+      "accession": "0000950170-23-035122",
+      "filed": "2023-07-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+      "values": [
+        211915000000,
+        88523000000,
+        72361000000,
+        87582000000,
+        28107000000,
+        59475000000,
+        41.7728806361041
+      ],
+      "tags": [
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "OperatingIncomeLoss",
+        "NetIncomeLoss",
+        "NetCashProvidedByUsedInOperatingActivities",
+        "PaymentsToAcquirePropertyPlantAndEquipment"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+      "status": 200,
+      "retrieved": "2026-12-29T01:51:17+00:00"
+    },
+    {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "status": 200,
+      "retrieved": "2026-12-29T01:51:19+00:00"
+    }
+  ]
+}
